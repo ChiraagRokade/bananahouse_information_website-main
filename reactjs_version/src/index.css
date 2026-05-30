@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Open Sans", "Poppins", system-ui, sans-serif;
+  --font-serif: "Merriweather", Georgia, serif;
+  --color-primary: #94c045;
+  --color-primary-hover: #aacd6b;
+  --color-dark: #3c4133;
+}
+
+/* Custom global styles to smooth transitions and add premium touch */
+html, body {
+  font-family: var(--font-sans);
+  color: #444444;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+.premium-gradient {
+  background: linear-gradient(135deg, #94c045 0%, #7da537 100%);
+}
+
+.premium-glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.text-justify {
+  text-align: justify;
+}
